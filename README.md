@@ -1,2 +1,32 @@
-# chat-de-bureau
-Ramsès, un chat en pixel art qui vit en bas de l'écran Windows.
+# Ramsès, le chat de bureau
+
+Un chat en pixel art qui vit en bas de l'écran, au-dessus de la barre des tâches. Il marche, dort, joue, fait sa toilette et rapporte des stickers. Il est muet, et les clics passent au travers.
+
+## [Télécharger pour Windows](https://github.com/bestetfarcay-collab/chat-de-bureau/releases/latest/download/Installer-Chat-de-bureau.exe)
+
+Windows 10 ou 11, 64 bits. Environ 120 Mo. Aucun compte à créer, et aucune connexion nécessaire une fois installé.
+
+## Installer
+
+1. Clique sur le lien ci-dessus, puis ouvre le fichier téléchargé.
+2. Windows peut afficher « Windows a protégé votre ordinateur » : l'application n'a pas de signature payante, Windows ne la connaît donc pas. Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+3. Suis l'installation. Ramsès arrive en bas de l'écran.
+
+Une ancienne version est déjà installée ? Lance simplement le nouvel installateur : l'album et les réglages sont gardés. Si Ramsès avait été installé depuis l'application Claude, désinstalle cette version-là d'abord, sinon il y aura deux chats.
+
+## Au quotidien
+
+| Pour… | Faire |
+|---|---|
+| le caresser | passer la souris sur lui, de gauche à droite |
+| le déplacer | le prendre avec la souris et le poser ailleurs |
+| ouvrir le menu | clic droit sur lui, ou sur son icône près de l'horloge |
+| prendre le sticker qu'il tient | cliquer sur lui |
+| le cacher ou le faire revenir | Alt + Maj + C |
+
+## Un souci d'affichage ?
+
+- **Un fond noir ou gris autour de lui** : menu Démarrer, « Chat de bureau (si fond noir) ».
+- **Il a disparu** : icône près de l'horloge, « Remettre Ramsès sur le bureau ».
+
+Pour le désinstaller : Paramètres de Windows, Applications, « Chat de bureau ».
