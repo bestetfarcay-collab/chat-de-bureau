@@ -21,6 +21,7 @@ Une ancienne version est déjà installée ? Lance simplement le nouvel installa
 | le caresser | passer la souris sur lui, de gauche à droite |
 | le déplacer | le prendre avec la souris et le poser ailleurs |
 | ouvrir le menu | clic droit sur lui, ou sur son icône près de l'horloge |
+| l'envoyer dans son arbre à chat, ou l'en faire descendre | clic droit, première ligne du menu |
 | prendre le sticker qu'il tient | cliquer sur lui |
 | le cacher ou le faire revenir | Alt + Maj + C |
 
