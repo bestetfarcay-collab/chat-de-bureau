@@ -2,7 +2,7 @@
 
 Un chat en pixel art qui vit en bas de l'écran, au-dessus de la barre des tâches. Il marche, dort, joue, fait sa toilette et rapporte des stickers. Il est muet, et les clics passent au travers.
 
-## [Télécharger pour Windows](https://github.com/bestetfarcay-collab/chat-de-bureau/releases/latest/download/Installer-Chat-de-bureau.exe)
+## [Télécharger pour Windows](https://github.com/bestetfarcay-collab/chat-de-bureau/raw/main/Installer-Chat-de-bureau.exe)
 
 Windows 10 ou 11, 64 bits. Environ 120 Mo. Aucun compte à créer, et aucune connexion nécessaire une fois installé.
 
