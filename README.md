@@ -9,7 +9,7 @@ Windows 10 ou 11, 64 bits. Environ 120 Mo. Aucun compte à créer, et aucune con
 ## Installer
 
 1. Clique sur le lien ci-dessus, puis ouvre le fichier téléchargé.
-2. Windows peut afficher « Windows a protégé votre ordinateur » : l'application n'a pas de signature payante, Windows ne la connaît donc pas. Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+2. Windows peut afficher « Windows a protégé votre ordinateur » : l'application n'a pas de signature payante, Windows ne la connaît donc pas. Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. Si ce bouton n'existe pas (message « Contrôle intelligent des applications » ou « stratégie de contrôle d'application »), ce PC n'accepte que les applications signées : Ramsès ne peut pas s'y installer.
 3. Suis l'installation. Ramsès arrive en bas de l'écran.
 
 Une ancienne version est déjà installée ? Lance simplement le nouvel installateur : l'album et les réglages sont gardés. Si Ramsès avait été installé depuis l'application Claude, désinstalle cette version-là d'abord, sinon il y aura deux chats.
