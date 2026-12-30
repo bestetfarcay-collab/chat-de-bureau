@@ -1,6 +1,6 @@
 # Ramsès, le chat de bureau
 
-Un chat en pixel art qui vit en bas de l'écran, au-dessus de la barre des tâches. Il marche, dort, joue, fait sa toilette et rapporte des stickers. Il est muet, et les clics passent au travers.
+Un chat en pixel art qui vit en bas de l'écran, au-dessus de la barre des tâches. Il marche, dort, joue, fait sa toilette et rapporte des stickers. Il dort beaucoup, comme un vrai chat. Il bouge en dormant : une oreille frémit, ses pattes courent. Il rêve aussi, dans un petit nuage : s'il fait un cauchemar, une caresse le chasse. Ne le secoue pas trop en l'air : il perd un cœur en retombant, comme dans Minecraft, et une caresse le lui rend. Il est muet, sauf si tu actives son ronronnement, et les clics passent au travers.
 
 ## [Télécharger pour Windows](https://github.com/bestetfarcay-collab/chat-de-bureau/raw/main/Installer-Chat-de-bureau.exe)
 
@@ -18,12 +18,14 @@ Une ancienne version est déjà installée ? Lance simplement le nouvel installa
 
 | Pour… | Faire |
 |---|---|
-| le caresser | passer la souris sur lui, de gauche à droite |
+| le caresser | passer doucement la souris sur sa tête (le ventre, il n'aime pas) |
+| jouer avec lui | double-cliquer sur lui (s'il est fatigué, il refuse) |
 | le déplacer | le prendre avec la souris et le poser ailleurs |
 | ouvrir le menu | clic droit sur lui, ou sur son icône près de l'horloge |
 | l'envoyer dans son arbre à chat, ou l'en faire descendre | clic droit, première ligne du menu |
 | prendre le sticker qu'il tient | cliquer sur lui |
-| le cacher ou le faire revenir | Alt + Maj + C |
+| le cacher ou le faire revenir | Ctrl + Alt + P, ou Alt + Maj + C |
+| le rappeler dans son coin | Ctrl + Alt + R |
 
 ## Un souci d'affichage ?
 
