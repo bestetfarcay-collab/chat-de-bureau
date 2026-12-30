@@ -1,6 +1,6 @@
 # Ramsès, le chat de bureau
 
-Un chat en pixel art qui vit en bas de l'écran, au-dessus de la barre des tâches. Il marche, dort, joue, fait sa toilette et rapporte des stickers. Il dort beaucoup, comme un vrai chat. Il bouge en dormant : une oreille frémit, ses pattes courent. Il rêve aussi, dans un petit nuage : s'il fait un cauchemar, une caresse le chasse. Ne le secoue pas trop en l'air : il perd un cœur en retombant, comme dans Minecraft, et une caresse le lui rend. Il est muet, sauf si tu actives son ronronnement, et les clics passent au travers.
+Un chat en pixel art qui vit en bas de l'écran, au-dessus de la barre des tâches. Il marche, dort, joue, fait sa toilette et rapporte des stickers. Il dort beaucoup, comme un vrai chat. Il bouge en dormant : une oreille frémit, ses pattes courent. Il rêve aussi, dans un petit nuage : s'il fait un cauchemar, une caresse le chasse. Ne le secoue pas trop en l'air : il perd un cœur en retombant, comme dans Minecraft, et une caresse le lui rend. De temps en temps, il lui arrive des choses : un ballon l'emporte, un nuage pleut sur lui seul, il creuse et trouve une gemme. Il est muet, sauf si tu actives son ronronnement, et les clics passent au travers.
 
 ## [Télécharger pour Windows](https://github.com/bestetfarcay-collab/chat-de-bureau/raw/main/Installer-Chat-de-bureau.exe)
 
